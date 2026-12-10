@@ -21,9 +21,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=light" alt="Tech Stack: Figma, HTML, CSS, Tailwind, JS, TS, Vue, Next.js, PHP, Laravel, Kotlin, Flutter, Dart, Python, Rust, Node.js, MySQL, PostgreSQL, Supabase, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Chtml%2Ccss%2Ctailwind%2Cjs%2Cts%2Cvue%2Cnextjs%2Cphp%2Claravel%2Ckotlin%2Cflutter%2Cdart%2Cpython%2Crust%2Cnodejs%2Cmysql%2Cpostgres%2Csupabase%2Cgit&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma%2Chtml%2Ccss%2Ctailwind%2Cjs%2Cts%2Cvue%2Cnextjs%2Cphp%2Claravel%2Ckotlin%2Cflutter%2Cdart%2Cpython%2Crust%2Cnodejs%2Cmysql%2Cpostgres%2Csupabase%2Cgit&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=figma%2Chtml%2Ccss%2Ctailwind%2Cjs%2Cts%2Cvue%2Cnextjs%2Cphp%2Claravel%2Ckotlin%2Cflutter%2Cdart%2Cpython%2Crust%2Cnodejs%2Cmysql%2Cpostgres%2Csupabase%2Cgit&perline=10&theme=light" alt="Tech Stack: Figma, HTML, CSS, Tailwind, JS, TS, Vue, Next.js, PHP, Laravel, Kotlin, Flutter, Dart, Python, Rust, Node.js, MySQL, PostgreSQL, Supabase, Git" />
   </picture>
 </p>
 
