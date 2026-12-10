@@ -1,93 +1,43 @@
-<!-- [![MasterHead](linkgambar)] -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=5" />
+  <img src="assets/hero-light.svg?v=5" width="900" height="164" alt="Muammar Ramadhani Maulizidan (Zii), Asisten Pranata Komputer at BPS Kota Prabumulih, UI/UX Designer, Fullstack Web and Mobile Developer" />
+</picture>
 
-<h1 align="left">Hi 👋, I'm Muammar Ramadhani Maulizidan!</h1>
-<h3 align="left">A Newbie Developer</h3>
-
-- 🤝 I’m looking for help with *learn and discuss more about code.*
-
-- 💬 Ask me about *HTML, CSS, Javascript, Java, PHP, Python*
-
-- 📫 How to reach me *muammarramadhanimaulizidan@gmail.com*
-
-- ⚡ Fun fact *i like anime and cat*
-
-### Connect with me
-<p align="left">
-<a href="https://linkedin.com/in/muammarrm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muammarrm" height="30" width="40" /></a>
-
-### Leanguage and tools
-<p align="left"> 
-  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/> 
-  </a> 
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://openai.com/chatgpt" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="chatgpt" width="40" height="40"/> 
-  </a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="vuejs" width="40" height="40"/> 
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/muammarrm"><img src="https://img.shields.io/badge/LinkedIn-264152?style=flat-square&logo=linkedin&logoColor=white" height="22" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/zii_ovt/"><img src="https://img.shields.io/badge/Instagram-264152?style=flat-square&logo=instagram&logoColor=white" height="22" alt="Instagram @zii_ovt" /></a>
+  <a href="https://www.tiktok.com/@muammar.rm"><img src="https://img.shields.io/badge/TikTok-264152?style=flat-square&logo=tiktok&logoColor=white" height="22" alt="TikTok @muammar.rm" /></a>
+  <a href="mailto:muammarramadhanimaulizidan@gmail.com"><img src="https://img.shields.io/badge/Email-C42231?style=flat-square&logo=gmail&logoColor=white" height="22" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=muammarrm&label=Profile%20views&color=264152&style=flat-square" height="22" alt="Profile views counter" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FmuammarRM&query=%24.public_repos&label=Public%20repos&color=264152&style=flat-square" height="22" alt="Public repositories counter" />
 </p>
 
-### Github Statistic
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muammarrm&label=Profile%20views&color=0e75b6&style=flat" alt="muammarrm" /> </p>
+👋 Hey there! I'm **Zii** (Muammar), currently working as an *Asisten Pranata Komputer* at BPS Kota Prabumulih and an Information Systems grad from Universitas Sriwijaya (GPA 3.95). I love turning Figma UI/UX ideas 🎨 into working web, mobile, and desktop apps 💻. Along the way I also interned at CV. Imarah Promosindo, joined Bangkit Academy (MSIB 7) and GDSC UNSRI, and co-authored 3 SINTA papers on AI and data 📚.
 
-<div style="display: flex; justify-content: space-between;">
+🌱 Always excited to pick up new tech, hunt down stubborn bugs 🐛, and get a little better with every project. Off-screen, you'll probably catch me watching anime 🍜 or hanging out with cats 🐱. Feel free to reach out on LinkedIn, Instagram, TikTok, or email if you want to chat about code, design, or swap anime recommendations 💬
 
-  <a href="https://github.com/muammarRM">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=muammarRM&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  </a>
+### 🛠️ Tech Stack
 
-  <a href="https://git.io/streak-stats">
-    <img width="48%" src="https://streak-stats.demolab.com?user=muammarRM&theme=dark&hide_border=true&border_radius=6&short_numbers=true&mode=weekly" alt="GitHub Streak" />
-  </a>
-
-</div>
-
-<p align="left">
-  <a href="https://github.com/muammarRM">
-    <img src="https://github-profile-trophy.vercel.app/?username=muammarRM&theme=tokyonight&row=1&column=6" alt="GitHub Trophies" />
-  </a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=figma,html,css,tailwind,js,ts,vue,nextjs,php,laravel,kotlin,flutter,dart,python,rust,nodejs,mysql,postgres,supabase,git&perline=10&theme=light" alt="Tech Stack: Figma, HTML, CSS, Tailwind, JS, TS, Vue, Next.js, PHP, Laravel, Kotlin, Flutter, Dart, Python, Rust, Node.js, MySQL, PostgreSQL, Supabase, Git" />
+  </picture>
 </p>
 
-<!--START_SECTION:waka-->
+### 📊 GitHub Stats
 
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-<!-- [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=muammarrm&repo=Aplikasi-Dicoding-Event)](https://github.com/muammarRM/Aplikasi-Dicoding-Event)) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=muammarRM&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&disable_animations=true&border_radius=8&bg_color=0D1117&border_color=30363D&title_color=7AB0D0&text_color=C9D1D9&icon_color=F87171" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=muammarRM&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&disable_animations=true&border_radius=8&bg_color=FFFFFF&border_color=D0D7DE&title_color=264152&text_color=334155&icon_color=C42231" />
+    <img width="36%" src="https://github-stats-extended.vercel.app/api?username=muammarRM&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&disable_animations=true&border_radius=8&bg_color=FFFFFF&border_color=D0D7DE&title_color=264152&text_color=334155&icon_color=C42231" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=muammarRM&mode=weekly&disable_animations=true&border_radius=8&background=0D1117&border=30363D&stroke=30363D&ring=F87171&fire=F87171&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=7AB0D0&sideLabels=7AB0D0&dates=9FB0C0&short_numbers=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=muammarRM&mode=weekly&disable_animations=true&border_radius=8&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=C42231&fire=C42231&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=264152&sideLabels=264152&dates=475569&short_numbers=true" />
+    <img width="59%" src="https://streak-stats.demolab.com?user=muammarRM&mode=weekly&disable_animations=true&border_radius=8&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=C42231&fire=C42231&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=264152&sideLabels=264152&dates=475569&short_numbers=true" alt="GitHub Streak" />
+  </picture>
+</p>
